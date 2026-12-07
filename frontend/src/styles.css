@@ -143,3 +143,64 @@ tr:hover td { background: #f8faff; }
 .notice.warn { background: #fff6e5; color: var(--warn); }
 .notice.err { background: #fdecec; color: var(--danger); }
 .notice.ok { background: #e8f7ef; color: var(--ok); }
+
+/* ---------- 地区变体功能 ---------- */
+.badge.prov { background: #eef2ff; color: var(--primary-dark); }
+.badge.prov-region_override { background: #e3f6ec; color: var(--ok); }
+.badge.prov-region_force_source { background: #f3e8ff; color: #7a3bd0; }
+.badge.prov-base_inherited { background: #e6f0ff; color: var(--primary); }
+.badge.prov-source_fallback { background: #fde8e8; color: var(--danger); }
+.badge.prov-flat_package { background: #eef2ff; color: var(--primary-dark); }
+.badge.mode.mode-uncovered { background: #eceff3; color: #556070; }
+.badge.mode.mode-override { background: #e3f6ec; color: var(--ok); }
+.badge.mode.mode-force_source { background: #f3e8ff; color: #7a3bd0; }
+
+.tab-count { display: inline-block; min-width: 18px; padding: 0 5px; margin-left: 6px; border-radius: 999px; background: var(--danger); color: #fff; font-size: 11px; line-height: 18px; text-align: center; }
+
+.stat-chips { display: inline-flex; gap: 6px; flex-wrap: wrap; }
+.chip { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 12px; background: #f1f3f8; color: var(--muted); }
+.chip-base { background: #e6f0ff; color: var(--primary); }
+.chip-region { background: #e3f6ec; color: var(--ok); }
+.chip-source { background: #f3e8ff; color: #7a3bd0; }
+.chip-warn { background: #fff4e0; color: var(--warn); }
+.chip-sm { padding: 0; background: transparent; }
+.chip-sm .badge { font-size: 11px; }
+
+.cell-template { max-width: 220px; white-space: pre-wrap; word-break: break-all; font-size: 12px; color: #44506a; }
+.rendered-text.compact { font-size: 14px; font-weight: 600; padding: 4px 8px; }
+tr.row-recheck td { background: #fff8ec; }
+
+/* 拓扑图 */
+.topo-graph { display: flex; flex-direction: column; align-items: center; gap: 0; padding: 10px 0; }
+.topo-node { border: 2px solid var(--border); border-radius: 12px; padding: 12px 22px; text-align: center; background: #fafbfd; min-width: 220px; }
+.topo-node.base-node { border-color: var(--primary); background: #eef4ff; }
+.topo-node.region-node { border-color: #9fb8f2; background: #fff; }
+.topo-code { font-size: 17px; font-weight: 700; color: var(--text); }
+.topo-name { color: var(--muted); font-size: 13px; margin: 2px 0 6px; }
+.topo-links { display: flex; gap: 26px; flex-wrap: wrap; justify-content: center; margin-top: 6px; }
+.topo-edge { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.topo-arrow { font-size: 11px; color: var(--muted); }
+
+/* 弹窗内决策/审核栈 */
+.decision-stack, .review-stack { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.review-stack input[type=text] { width: 100%; }
+
+/* 客户端安装卡片 */
+.client-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; }
+.client-card { border: 1px solid var(--border); border-radius: 12px; padding: 14px; background: #fafbfd; }
+.client-card-head { display: flex; align-items: baseline; gap: 8px; margin-bottom: 8px; }
+.client-active { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 10px; font-size: 13px; }
+.client-pkgs { font-size: 11px; color: var(--primary-dark); margin: 4px 0 6px; word-break: break-all; }
+.prov-counts { display: flex; gap: 6px; flex-wrap: wrap; }
+.staging-box { margin-top: 8px; display: flex; flex-direction: column; gap: 6px; }
+.staging-item { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; background: #fff8ec; border: 1px dashed var(--warn); border-radius: 8px; padding: 8px 10px; font-size: 12px; }
+
+/* 记账卡片 */
+.account-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.account-card { border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; background: #fafbfd; }
+.account-card.warn-card { border-color: #f0d29a; background: #fff8ec; }
+.account-num { font-size: 24px; font-weight: 800; color: var(--primary); }
+.account-sub { font-size: 12px; font-weight: 600; color: var(--warn); margin-left: 8px; }
+.account-lbl { font-size: 12px; color: var(--muted); margin-top: 4px; line-height: 1.5; }
+.region-glossary-grid { grid-template-columns: repeat(5, 1fr); }
+@media (max-width: 1100px) { .region-glossary-grid { grid-template-columns: repeat(2, 1fr); } }

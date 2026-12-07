@@ -8,14 +8,18 @@ import ReviewPage from './components/ReviewPage'
 import ReleasePage from './components/ReleasePage'
 import SamplePagesPage from './components/SamplePagesPage'
 import EventsPage from './components/EventsPage'
+import RegionPage from './components/RegionPage'
+import ClientPage from './components/ClientPage'
 
-type NavKey = 'keys' | 'translator' | 'review' | 'release' | 'sample' | 'events'
+type NavKey = 'keys' | 'translator' | 'review' | 'release' | 'regions' | 'client' | 'sample' | 'events'
 
 const NAV: Array<{ key: NavKey; label: string; roles: Role[] }> = [
   { key: 'keys', label: '产品键编辑', roles: ['pm'] },
   { key: 'translator', label: '译者工作区', roles: ['translator'] },
   { key: 'review', label: '审核页面预览', roles: ['reviewer'] },
   { key: 'release', label: '发布管理', roles: ['pm'] },
+  { key: 'regions', label: '地区变体管理', roles: ['pm', 'translator', 'reviewer'] },
+  { key: 'client', label: '语言包客户端', roles: ['pm', 'translator', 'reviewer'] },
   { key: 'sample', label: '虚构产品页面', roles: ['pm', 'translator', 'reviewer'] },
   { key: 'events', label: '操作审计日志', roles: ['pm', 'translator', 'reviewer'] },
 ]
@@ -30,7 +34,13 @@ export default function App() {
   function handleLogin(u: LoginUser) {
     localStorage.setItem('i18n_user', JSON.stringify(u))
     setUser(u)
-    setNav(u.roles.includes('pm') ? 'keys' : u.roles.includes('translator') ? 'translator' : 'review')
+    setNav(
+      u.roles.includes('pm')
+        ? 'keys'
+        : u.roles.includes('translator')
+          ? 'translator'
+          : 'review',
+    )
   }
 
   async function handleLogout() {
@@ -77,6 +87,8 @@ export default function App() {
         {activeNav === 'translator' && <TranslatorPage />}
         {activeNav === 'review' && <ReviewPage />}
         {activeNav === 'release' && <ReleasePage />}
+        {activeNav === 'regions' && <RegionPage user={user} />}
+        {activeNav === 'client' && <ClientPage user={user} />}
         {activeNav === 'sample' && <SamplePagesPage />}
         {activeNav === 'events' && <EventsPage />}
       </main>

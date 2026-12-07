@@ -1,0 +1,8 @@
+{
+  "name": "missing_base",
+  "title": "缺基础包（覆盖包引用的基础包不在组合中）",
+  "expected_codes": [
+    "MISSING_DEPENDENCY"
+  ],
+  "report_ok": false
+}

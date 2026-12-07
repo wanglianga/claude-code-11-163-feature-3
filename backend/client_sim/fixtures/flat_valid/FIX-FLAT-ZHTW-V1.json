@@ -1,0 +1,825 @@
+{
+  "format": "flat-v1",
+  "kind": "flat-region",
+  "package_no": "FIX-FLAT-ZHTW-V1",
+  "combo_no": "FIX-COMBO-FLAT",
+  "version": "1.0.0",
+  "language": "zh-TW",
+  "language_name": "繁體中文（台灣）",
+  "entry_count": 100,
+  "entries": [
+    {
+      "key": "rv.action.01",
+      "key_id": 2000,
+      "source_revision": 1,
+      "source_sha256": "3e52f04f92e08070a6a4ea9721ad715dd53f2bfced6dab220fbd379613a796d0",
+      "template": "打开",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.02",
+      "key_id": 2001,
+      "source_revision": 1,
+      "source_sha256": "d7cf5045c01b2eb981a4b2640ddf66c8de124d3874c0df894afd23a04e256eca",
+      "template": "关闭",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.03",
+      "key_id": 2002,
+      "source_revision": 1,
+      "source_sha256": "f7e6729d30cf78fbec257e2b5bc327d3013393419143eb9d38dd3534a1d5b105",
+      "template": "编辑",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.04",
+      "key_id": 2003,
+      "source_revision": 1,
+      "source_sha256": "b26de372b4b0eaac60202884a72db98a6be6e9036e785ea867ea01c5f7921098",
+      "template": "删除",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.05",
+      "key_id": 2004,
+      "source_revision": 1,
+      "source_sha256": "f66dc4fe259c8634225281e427124adb309e67757e185bbdfa8268d0982a2599",
+      "template": "确认",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.06",
+      "key_id": 2005,
+      "source_revision": 1,
+      "source_sha256": "c0774c185060fc1366ab0c01488af84eb5e4e1f4f59229431e064de73e0de6c5",
+      "template": "取消",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.07",
+      "key_id": 2006,
+      "source_revision": 1,
+      "source_sha256": "417cf9c08b0b8d6c7b661371dbe0bfc75445bb4b2a1ca626afd4e4ca1dcbd8d1",
+      "template": "应用",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.08",
+      "key_id": 2007,
+      "source_revision": 1,
+      "source_sha256": "ec0dd7ff6076fd7aaea3b8abb0b5f2f703c7516d06cbdfef3defe45ab0592689",
+      "template": "刷新",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.09",
+      "key_id": 2008,
+      "source_revision": 1,
+      "source_sha256": "bde99b13e0a9d5a282291da3d8b0890f6f50ca24317c63d470623523c979ff96",
+      "template": "搜索",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.10",
+      "key_id": 2009,
+      "source_revision": 1,
+      "source_sha256": "806fd7d0fadddfcd84da3000b1fca4ddbca7863828f45938e0d62621ba9f3139",
+      "template": "筛选",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.11",
+      "key_id": 2010,
+      "source_revision": 1,
+      "source_sha256": "98a7d21447bd267b807ab4fa8f25ba014181976bcbdfb48122596ff9224e85b2",
+      "template": "排序",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.12",
+      "key_id": 2011,
+      "source_revision": 1,
+      "source_sha256": "99926cd22134f3db4c679056a93501a7ed9a27dd3028be1a72de2150fb7bce40",
+      "template": "导出",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.13",
+      "key_id": 2012,
+      "source_revision": 1,
+      "source_sha256": "177b228ef7d8cf7a01e22cf6ad51e352f3432d0b38dcc6d70d522be55140dbf7",
+      "template": "导入",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.14",
+      "key_id": 2013,
+      "source_revision": 1,
+      "source_sha256": "1120b36b44bc664a109caf0ec7e28c13ef00e608ddab0e7812469355376b6fd7",
+      "template": "上传",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.15",
+      "key_id": 2014,
+      "source_revision": 1,
+      "source_sha256": "41533734a5a7b89d7d71651a377cbd7d509b922413ca059b398b85324940c0d7",
+      "template": "下载",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.16",
+      "key_id": 2015,
+      "source_revision": 1,
+      "source_sha256": "331e1584943b09b9b2a27aeb787873184168cea298ccf71171dc16d4f8126dc4",
+      "template": "分享",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.17",
+      "key_id": 2016,
+      "source_revision": 1,
+      "source_sha256": "4f60d1e142affa9c95598f06cc5fd65a39395ea317819d200f25e466661ccc7c",
+      "template": "复制",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.18",
+      "key_id": 2017,
+      "source_revision": 1,
+      "source_sha256": "9f61e78a8d007103d97a3a90fa19b7e46b61060d33603368c5df1108545486ee",
+      "template": "粘贴",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.19",
+      "key_id": 2018,
+      "source_revision": 1,
+      "source_sha256": "675036bd3758c1f74bb164b6e6249c8671ce1dad557db420eeef0c0c61e4e32a",
+      "template": "撤销",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.action.20",
+      "key_id": 2019,
+      "source_revision": 1,
+      "source_sha256": "edbb8c17ae5dc86b4a0d8fd95bf2e49fb79499db9d0ac746577291da560b2c0d",
+      "template": "重做",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.01",
+      "key_id": 2020,
+      "source_revision": 1,
+      "source_sha256": "6cc5df35f0338e230e9e633ead9991f08f62cab45a3264978daedc6747867305",
+      "template": "姓名",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.02",
+      "key_id": 2021,
+      "source_revision": 1,
+      "source_sha256": "0b57e967ff55ce5d934b1ac35a1e4a404e69444be35dba221b8a345b161d4ec6",
+      "template": "电子邮箱",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.03",
+      "key_id": 2022,
+      "source_revision": 1,
+      "source_sha256": "9e10723b0401305948bb37923eca0c3d39cec1ae300540438c3c40ae005f5e31",
+      "template": "密码",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.04",
+      "key_id": 2023,
+      "source_revision": 1,
+      "source_sha256": "05cb024645a875486e93824ea6a6bd51409975c7e26e200c96a2667aeb75488d",
+      "template": "确认密码",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.05",
+      "key_id": 2024,
+      "source_revision": 1,
+      "source_sha256": "7012b7b439a2bda690d50015f045c1fda436e20ea8944a544969629971ad3bb3",
+      "template": "手机号码",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.06",
+      "key_id": 2025,
+      "source_revision": 1,
+      "source_sha256": "3b5a53b6d058a02a37f12461b7fb4dbc5d95f9fa1de1ed81097becd54fabaf2a",
+      "template": "地址",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.07",
+      "key_id": 2026,
+      "source_revision": 1,
+      "source_sha256": "4121b32679b63ffc2c4183a26ff5a7bee6093cf0d97eff4ee442be38cd041460",
+      "template": "城市",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.08",
+      "key_id": 2027,
+      "source_revision": 1,
+      "source_sha256": "4623ea4ab145d16d9ba67a2e82d6b0b45d5adc6c1634eb4a6b6d7e2104ce905a",
+      "template": "国家/地区",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.09",
+      "key_id": 2028,
+      "source_revision": 1,
+      "source_sha256": "9b9b86cd969fcfedd01273da0fd4f2626b2ba6b419b1320af01c79c39e6ef09a",
+      "template": "邮政编码",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.10",
+      "key_id": 2029,
+      "source_revision": 1,
+      "source_sha256": "7de3cdd88fdfc24b35e3d34147094f096569f7ed89443b9c857d862263b19d86",
+      "template": "必填项",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.11",
+      "key_id": 2030,
+      "source_revision": 1,
+      "source_sha256": "84b328c35c592d2ade8c85cdf5254c1dc92c6c7df6db33648f1a5e1895225296",
+      "template": "邮箱格式不正确",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.12",
+      "key_id": 2031,
+      "source_revision": 1,
+      "source_sha256": "5b69e4f07d3b055f747113609659d04fbc56417a7b8664607c4d8e2735279017",
+      "template": "密码长度过短",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.13",
+      "key_id": 2032,
+      "source_revision": 1,
+      "source_sha256": "fe9973322bb4c612b0b45713e15a9b24ca02776741d37741f442618a3100dbce",
+      "template": "提交",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.14",
+      "key_id": 2033,
+      "source_revision": 1,
+      "source_sha256": "bf91b71a9aa76e9492ce6e63f9ae7488e9b4c08bbde532004e02463d7301acd4",
+      "template": "重置",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.15",
+      "key_id": 2034,
+      "source_revision": 1,
+      "source_sha256": "a9851c28b343e87b5854922a712e56bd2f9fd9f7976749f60921acf88abc6d99",
+      "template": "保存更改",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.16",
+      "key_id": 2035,
+      "source_revision": 1,
+      "source_sha256": "1e97eae8db82db5d9a9f4b88496fce5f873d29abc702e7061e3eadccbf612bba",
+      "template": "取消更改",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.17",
+      "key_id": 2036,
+      "source_revision": 1,
+      "source_sha256": "9a8bb238dc855a1c76baa30a147707c5b5b7694f779cc96228b3da99468efec8",
+      "template": "下一步",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.18",
+      "key_id": 2037,
+      "source_revision": 1,
+      "source_sha256": "2d3a261467ff6b323d4eb50dd09e7a54144f11fc3871b048a3bd4160fe6eea5c",
+      "template": "上一步",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.19",
+      "key_id": 2038,
+      "source_revision": 1,
+      "source_sha256": "b3907da0ad234f100460a623311ac392a788e4bf4924f7086e4c9e3127a84e19",
+      "template": "完成",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.form.20",
+      "key_id": 2039,
+      "source_revision": 1,
+      "source_sha256": "9d5e4440db18e477c11fa231a7a2e7e0cc69cfb647bbb90987ed83bb4a5b26cd",
+      "template": "跳过",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.glossary.01",
+      "key_id": 2040,
+      "source_revision": 1,
+      "source_sha256": "c1db83d165ed908a486fa07847c000ee987bdb8bb7fc6b6fdbbb9a932eab1005",
+      "template": "儲存",
+      "provenance": "region_override"
+    },
+    {
+      "key": "rv.glossary.02",
+      "key_id": 2041,
+      "source_revision": 1,
+      "source_sha256": "ec00af4c7c541603fffc484a39f51b0ecaa7fa50004e5725c4fd722e6cef2365",
+      "template": "軟體",
+      "provenance": "region_override"
+    },
+    {
+      "key": "rv.glossary.03",
+      "key_id": 2042,
+      "source_revision": 1,
+      "source_sha256": "ab580e9372aabbe72eb5c87dcdf594fa5c6f3891114a3413214ab27ad528f62b",
+      "template": "滑鼠",
+      "provenance": "region_override"
+    },
+    {
+      "key": "rv.glossary.04",
+      "key_id": 2043,
+      "source_revision": 1,
+      "source_sha256": "025338cd66993b43f1d11dbfe946c6b7aebad3e9197adc1b970145c909a6a38c",
+      "template": "螢幕",
+      "provenance": "region_override"
+    },
+    {
+      "key": "rv.glossary.05",
+      "key_id": 2044,
+      "source_revision": 1,
+      "source_sha256": "6c3d4d8e36f71b44be716f9ab72f5e361b59adfcc0e85b08eeeac374b08b095b",
+      "template": "印表機",
+      "provenance": "region_override"
+    },
+    {
+      "key": "rv.glossary.06",
+      "key_id": 2045,
+      "source_revision": 1,
+      "source_sha256": "f57a547dfed3b5541b22772f826adfcd5076824061df9467335113fc716bde4d",
+      "template": "檔案",
+      "provenance": "region_override"
+    },
+    {
+      "key": "rv.glossary.07",
+      "key_id": 2046,
+      "source_revision": 1,
+      "source_sha256": "83909f82446ee9c3e82a04ace7c904f1b6a4b230d1b970b55932d62959fbe73d",
+      "template": "設定",
+      "provenance": "region_override"
+    },
+    {
+      "key": "rv.glossary.08",
+      "key_id": 2047,
+      "source_revision": 1,
+      "source_sha256": "a016434a1bc6b805366fdb139806773b9d297f6523e3929030a1766346a7a299",
+      "template": "登出",
+      "provenance": "region_override"
+    },
+    {
+      "key": "rv.glossary.09",
+      "key_id": 2048,
+      "source_revision": 1,
+      "source_sha256": "0b57e967ff55ce5d934b1ac35a1e4a404e69444be35dba221b8a345b161d4ec6",
+      "template": "電子郵件",
+      "provenance": "region_override"
+    },
+    {
+      "key": "rv.glossary.10",
+      "key_id": 2049,
+      "source_revision": 1,
+      "source_sha256": "6f1c3d4ae9d309376f2f99eeded2d613fbcb18a50b9b35a18d6ce51b898201c4",
+      "template": "桌上型電腦",
+      "provenance": "region_override"
+    },
+    {
+      "key": "rv.nav.01",
+      "key_id": 2050,
+      "source_revision": 1,
+      "source_sha256": "d2187d527809f5324ca15ce87ab5b2f1364f08638da56782c4111c4a89c2cf43",
+      "template": "首页",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.02",
+      "key_id": 2051,
+      "source_revision": 1,
+      "source_sha256": "a8d82d0a2e614f8f3f58da73740c1908bd6100c3e9d9172007b1cc60a22efc5a",
+      "template": "仪表盘",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.03",
+      "key_id": 2052,
+      "source_revision": 1,
+      "source_sha256": "316fbb8b57fce1e33fe749b163d8265a95e1c28c4baaeb574161e1217215f45e",
+      "template": "项目",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.04",
+      "key_id": 2053,
+      "source_revision": 1,
+      "source_sha256": "796e958604092b5bc1df25ebde59c77e0c38518bf4fe4b0a344295a0ca7625af",
+      "template": "文档",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.05",
+      "key_id": 2054,
+      "source_revision": 1,
+      "source_sha256": "e316f374662d8d01d8507c03759dbfa0330d06d74feee905f5b30053a69e5ae6",
+      "template": "报表",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.06",
+      "key_id": 2055,
+      "source_revision": 1,
+      "source_sha256": "727181e2e1586d2ca54157de3f85aa63268b8bdcc72197e0fd8ac921e16d22c8",
+      "template": "日历",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.07",
+      "key_id": 2056,
+      "source_revision": 1,
+      "source_sha256": "1c7c0485ac918b174c89375da0c582e443cc6e833280ae17a17908572cb612c4",
+      "template": "消息",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.08",
+      "key_id": 2057,
+      "source_revision": 1,
+      "source_sha256": "bf6b93906d73e81039028723a5a2f27210612b5f15ef2cc1778b8967dc9c8f73",
+      "template": "通知",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.09",
+      "key_id": 2058,
+      "source_revision": 1,
+      "source_sha256": "96ad4bd0f7baa40ec66761916d27b27c4a580c612e562d2e80648e68afe2fff7",
+      "template": "个人资料",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.10",
+      "key_id": 2059,
+      "source_revision": 1,
+      "source_sha256": "8a10a023803d51a159eb792e88a5ea147a06b337b6758c33a6049553472531f4",
+      "template": "账户",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.11",
+      "key_id": 2060,
+      "source_revision": 1,
+      "source_sha256": "f534bbe691d443f8daa30e9b83334464b7364127361cfd439f5b5e997e25ec47",
+      "template": "安全",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.12",
+      "key_id": 2061,
+      "source_revision": 1,
+      "source_sha256": "d4e11841abf2259383dca74e04797cf8099c9d65a496163982bf885d337fdd88",
+      "template": "隐私",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.13",
+      "key_id": 2062,
+      "source_revision": 1,
+      "source_sha256": "82099cab1635b70a1bb0e8abaa734f8f93b5a012e3f8636efdebdca881a89d39",
+      "template": "账单",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.14",
+      "key_id": 2063,
+      "source_revision": 1,
+      "source_sha256": "7849b56f465e7364ec567eec4e4e64f183ae215f5438bda6a63b5c63afb4126e",
+      "template": "订阅",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.15",
+      "key_id": 2064,
+      "source_revision": 1,
+      "source_sha256": "015c33c4ec95d38f34db669e99bf67a94f6fb98f92af95f111a1f55328bb9082",
+      "template": "团队",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.16",
+      "key_id": 2065,
+      "source_revision": 1,
+      "source_sha256": "6bbc51529519435c3066c47e6dd09413060adf1c2f066c28a681e5e96e776743",
+      "template": "成员",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.17",
+      "key_id": 2066,
+      "source_revision": 1,
+      "source_sha256": "b4aba51bf4160c742541755898064b42c21ec27bcd3532b201bec58404f58cf1",
+      "template": "角色",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.18",
+      "key_id": 2067,
+      "source_revision": 1,
+      "source_sha256": "7eccb908f0f866fc2a6961fc9e89a6cae197b14fb932204def3b21c299474341",
+      "template": "权限",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.19",
+      "key_id": 2068,
+      "source_revision": 1,
+      "source_sha256": "d6d55254e82dfecce07fe8129a48c666e8211a7219b0a1ccdedf079d841eda1e",
+      "template": "审计日志",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.nav.20",
+      "key_id": 2069,
+      "source_revision": 1,
+      "source_sha256": "4ef51407b02e0ae149f485a2cf649bb239d4bd8a033d901a30fc6ea7faf0a2c3",
+      "template": "帮助",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.01",
+      "key_id": 2070,
+      "source_revision": 1,
+      "source_sha256": "9e84d6d7b9885c4f88789ccd515f1c5d752cf53f88866d80d2814fd63c9630ec",
+      "template": "加载中…",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.02",
+      "key_id": 2071,
+      "source_revision": 1,
+      "source_sha256": "4e65400e023b52a32ff8464e0df26b7428dae0c6d38c272e2a4529fc9c37c5b6",
+      "template": "正在保存…",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.03",
+      "key_id": 2072,
+      "source_revision": 1,
+      "source_sha256": "7838916402d73dfead3795ca92648c0d1acbf3a81a7a45ff2889ddd15c1c1334",
+      "template": "保存成功",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.04",
+      "key_id": 2073,
+      "source_revision": 1,
+      "source_sha256": "9c132d6085c39cb4baa118d4fcff428f3086979b8818d4acdae0f9b7aaecb302",
+      "template": "已放弃更改",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.05",
+      "key_id": 2074,
+      "source_revision": 1,
+      "source_sha256": "9793ac88ce34f6d8492c0529b91ed2cceda5f34663bcaead4f5da087d5966ed5",
+      "template": "确定要继续吗？",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.06",
+      "key_id": 2075,
+      "source_revision": 1,
+      "source_sha256": "a6b78442375ffc69651c3fcdbcd6123324886fd472c9cba1869ce1d9439bade3",
+      "template": "此操作无法撤销",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.07",
+      "key_id": 2076,
+      "source_revision": 1,
+      "source_sha256": "a7f0a7bc5ea05c5fcc52543afd3d21a88701812be76cf84358bdc6746fe28c8e",
+      "template": "网络错误",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.08",
+      "key_id": 2077,
+      "source_revision": 1,
+      "source_sha256": "055e9d37432600ce39ac12762be6c4c0687d24a45187994a7a4b03beca6b91d2",
+      "template": "请稍后重试",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.09",
+      "key_id": 2078,
+      "source_revision": 1,
+      "source_sha256": "43798f4c65fa5eafaafa9462d0aafabe71e59a3b34f982c32ede6028d1b59db0",
+      "template": "未找到结果",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.10",
+      "key_id": 2079,
+      "source_revision": 1,
+      "source_sha256": "d997b55370449263b042e69a2c1c56185b2a37c44cfe3165648519532b4934bc",
+      "template": "搜索结果",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.11",
+      "key_id": 2080,
+      "source_revision": 1,
+      "source_sha256": "0938968f814b3ac2eafc21fc9348a3931bd08eb5645492cdd2dd9cf1e3053fd2",
+      "template": "已创建条目",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.12",
+      "key_id": 2081,
+      "source_revision": 1,
+      "source_sha256": "0fac624198f57410a4648789e9b454fa5c7b3c7e1437d0fdddb656ac3374bcd6",
+      "template": "已更新条目",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.13",
+      "key_id": 2082,
+      "source_revision": 1,
+      "source_sha256": "dcdbbb347cdee450ceed0bd5d5d414e09e0bbf2f506492c9c10c5178202865af",
+      "template": "已删除条目",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.14",
+      "key_id": 2083,
+      "source_revision": 1,
+      "source_sha256": "be25077bb179b7be41cb463bd9525e3edac7c8492d31078d30d1443bd3dfb327",
+      "template": "上传完成",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.15",
+      "key_id": 2084,
+      "source_revision": 1,
+      "source_sha256": "6766c6efe5cd4a7f57aedb36aad7662328c4f3a280d9d154e999c5b27a3fbb5f",
+      "template": "开始下载",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.16",
+      "key_id": 2085,
+      "source_revision": 1,
+      "source_sha256": "f17a7d1b1f1ce529c0aabfe8b2976cac886294bdb2233cd162749bf2c6a24d0b",
+      "template": "连接已断开",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.17",
+      "key_id": 2086,
+      "source_revision": 1,
+      "source_sha256": "3119a718904dede2690a13ee9b61236a2af7893c65d03282d89dc790d7e63267",
+      "template": "正在重新连接…",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.18",
+      "key_id": 2087,
+      "source_revision": 1,
+      "source_sha256": "1e9c7d3e9217f845e14dd668d112d627b474b4083022747feea26cb2cd8baddb",
+      "template": "会话已过期",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.19",
+      "key_id": 2088,
+      "source_revision": 1,
+      "source_sha256": "15025df3dbf938c632e39eb602fa30cc560f4549b28036077f251e1503735704",
+      "template": "请重新登录",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.status.20",
+      "key_id": 2089,
+      "source_revision": 1,
+      "source_sha256": "b12987f3ce4ec232d520cebec847bc58c20cd4915e63daf5212c3d9efd0aac61",
+      "template": "欢迎回来",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.tpl.code",
+      "key_id": 2090,
+      "source_revision": 1,
+      "source_sha256": "45f925b3d6edca4657c61627ecd9c009acc13df048da9469fcadc916b7bbdea3",
+      "template": "你的验证码是 {code}",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.tpl.date",
+      "key_id": 2091,
+      "source_revision": 1,
+      "source_sha256": "827559f87716bf89528302735c5ca0a7c3215f3556197c1ca7bea0fea9d48df5",
+      "template": "更新于 {date}",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.tpl.downloads",
+      "key_id": 2092,
+      "source_revision": 1,
+      "source_sha256": "0058b7e4f919adcbc754c1271b51bb8b66fa2367a5d44222b50bf6d90ba077b8",
+      "template": {
+        "countVar": "count",
+        "one": "已完成 1 次下载",
+        "other": "已完成 {count} 次下载"
+      },
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.tpl.files",
+      "key_id": 2093,
+      "source_revision": 1,
+      "source_sha256": "0cf3d484a38d8bfa0f7e1bdf8b9a7373c3c07f2cd9cf08fe7c89469ce9a7753c",
+      "template": {
+        "countVar": "count",
+        "one": "{folder} 中有 1 个文件",
+        "other": "{folder} 中有 {count} 个文件"
+      },
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.tpl.invite",
+      "key_id": 2094,
+      "source_revision": 1,
+      "source_sha256": "fad055a6b7e6e31ff23ce84831a8818067d7189ff160b6134b5dbc5c4f6e4848",
+      "template": "{name} 邀请你加入 {workspace}",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.tpl.mention",
+      "key_id": 2095,
+      "source_revision": 1,
+      "source_sha256": "1598b1510b54129ae90744f0ddb812f31312ef2b31cbb37117ac1c5f59b81958",
+      "template": "{name} 在 {channel} 中提到了你",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.tpl.page",
+      "key_id": 2096,
+      "source_revision": 1,
+      "source_sha256": "f18963cb82cfef7a864707ce2e367058b153ffb4457cfeba914a102b515c2e9d",
+      "template": "第 {page} 页，共 {total} 页",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.tpl.total",
+      "key_id": 2097,
+      "source_revision": 1,
+      "source_sha256": "d976d4cb76315c0889f6c8d3cb8efdc624a72efb0bc56cb94a8dd12eb5d8e181",
+      "template": "合计：{amount}",
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.tpl.unread",
+      "key_id": 2098,
+      "source_revision": 1,
+      "source_sha256": "1510443b1471975e46d33a6b2190f089aa82ce527d16779c2641aba6045edf35",
+      "template": {
+        "countVar": "count",
+        "one": "你有 1 条未读消息，{name}",
+        "other": "你有 {count} 条未读消息，{name}"
+      },
+      "provenance": "base_inherited"
+    },
+    {
+      "key": "rv.tpl.welcome",
+      "key_id": 2099,
+      "source_revision": 1,
+      "source_sha256": "eb3a512792a77efda33b45ee32e9370ba8f66e1e87f5b0333c3cd4cb91fe07ce",
+      "template": "欢迎，{name}",
+      "provenance": "base_inherited"
+    }
+  ],
+  "checksum": "sha256:50881ea9ed3e670bb5530a1afe5fc67a30457f88b9cc59a92557bbf60463299c"
+}

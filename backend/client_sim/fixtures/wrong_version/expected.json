@@ -1,0 +1,8 @@
+{
+  "name": "wrong_version",
+  "title": "引用错版本（要求 9.9.9，实际 2.0.0）",
+  "expected_codes": [
+    "VERSION_MISMATCH"
+  ],
+  "report_ok": false
+}

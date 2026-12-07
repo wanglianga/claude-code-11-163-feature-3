@@ -1,0 +1,8 @@
+{
+  "name": "identity_mismatch",
+  "title": "同名新键身份错配（旧覆盖不得绑定新键）",
+  "expected_codes": [
+    "KEY_IDENTITY_MISMATCH"
+  ],
+  "report_ok": true
+}

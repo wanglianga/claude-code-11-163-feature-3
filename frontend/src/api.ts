@@ -1,8 +1,19 @@
 import type {
+  ClientSamplePage,
+  ClientState,
+  FixtureScenario,
+  InstallResult,
+  PackageManifestResponse,
+  PrefillResult,
+  RegionCombo,
+  RegionKeyRow,
+  RegionQueueItem,
+  Topology,
+  ValidationReport,
+  WithdrawResult,
   EventRow,
   LoginUser,
   MessageKeyDto,
-  PrefillResult,
   ReleaseBatch,
   SamplePage,
   Stats,
@@ -157,4 +168,109 @@ export const api = {
     ),
 
   events: (limit = 100) => request<EventRow[]>(`/api/events?limit=${limit}`),
+
+  // ---------- 地区语言变体 ----------
+  topology: () => request<Topology>('/api/regions/topology'),
+  setBaseVariant: (code: string, name: string) =>
+    request<Topology['base']>('/api/regions/base', {
+      method: 'POST',
+      body: JSON.stringify({ code, name }),
+    }),
+  addRegion: (code: string, name: string) =>
+    request<Topology['regions'][number]>('/api/regions/variants', {
+      method: 'POST',
+      body: JSON.stringify({ code, name }),
+    }),
+  setRegionParent: (code: string, parentCode: string) =>
+    request<Topology['regions'][number]>(`/api/regions/variants/${encodeURIComponent(code)}/parent`, {
+      method: 'PUT',
+      body: JSON.stringify({ parent_code: parentCode }),
+    }),
+  regionKeys: (region: string, pageCode = 'region', includeDeleted = false) =>
+    request<RegionKeyRow[]>(
+      `/api/regions/${encodeURIComponent(region)}/keys?page_code=${pageCode}${
+        includeDeleted ? '&include_deleted=true' : ''
+      }`,
+    ),
+  setRegionDecision: (region: string, keyId: number, mode: 'uncovered' | 'force_source') =>
+    request<RegionKeyRow>(
+      `/api/regions/${encodeURIComponent(region)}/keys/${keyId}/decision`,
+      { method: 'PUT', body: JSON.stringify({ mode }) },
+    ),
+  saveRegionOverride: (region: string, keyId: number, targetTemplate: unknown) =>
+    request<RegionKeyRow>(
+      `/api/regions/${encodeURIComponent(region)}/keys/${keyId}/override`,
+      { method: 'PUT', body: JSON.stringify({ target_template: targetTemplate }) },
+    ),
+  approveBlank: (region: string, keyId: number, approved: boolean, comment = '') =>
+    request<RegionKeyRow>(
+      `/api/regions/${encodeURIComponent(region)}/keys/${keyId}/blank-approval`,
+      { method: 'POST', body: JSON.stringify({ approved, comment }) },
+    ),
+  regionReviewQueue: (region?: string) =>
+    request<RegionQueueItem[]>(
+      `/api/regions/review-queue/list${region ? `?region_code=${encodeURIComponent(region)}` : ''}`,
+    ),
+  submitRegionOverride: (overrideId: number) =>
+    request<RegionQueueItem>(`/api/regions/overrides/${overrideId}/submit`, { method: 'POST' }),
+  reviewRegionOverride: (overrideId: number, approve: boolean, comment: string) =>
+    request<RegionQueueItem>(
+      `/api/regions/overrides/${overrideId}/review?approve=${approve}`,
+      { method: 'POST', body: JSON.stringify({ comment }) },
+    ),
+  createCombo: (pageCode = 'region') =>
+    request<RegionCombo>('/api/regions/combos', {
+      method: 'POST',
+      body: JSON.stringify({ page_code: pageCode }),
+    }),
+  listCombos: () => request<RegionCombo[]>('/api/regions/combos/list'),
+  getCombo: (id: number) => request<RegionCombo>(`/api/regions/combos/${id}`),
+  packageManifest: (packageId: number) =>
+    request<PackageManifestResponse>(`/api/regions/packages/${packageId}/manifest`),
+
+  // ---------- 客户端安装模拟 ----------
+  clientState: (clientId = 'web-demo') =>
+    request<ClientState>(`/api/client/state?client_id=${encodeURIComponent(clientId)}`),
+  clientInstallCombo: (
+    region: string,
+    comboId: number,
+    fault?: 'disconnect_after_stage',
+    clientId = 'web-demo',
+  ) =>
+    request<InstallResult>('/api/client/install', {
+      method: 'POST',
+      body: JSON.stringify({ region_code: region, combo_id: comboId, fault: fault ?? null, client_id: clientId }),
+    }),
+  clientInstallManifests: (region: string, manifests: Array<Record<string, unknown>>, clientId = 'web-demo') =>
+    request<InstallResult>('/api/client/install', {
+      method: 'POST',
+      body: JSON.stringify({ region_code: region, manifests, client_id: clientId }),
+    }),
+  commitAttempt: (attemptId: string, clientId = 'web-demo') =>
+    request<InstallResult>(`/api/client/attempts/${encodeURIComponent(attemptId)}/commit`, {
+      method: 'POST',
+      body: JSON.stringify({ client_id: clientId }),
+    }),
+  abortAttempt: (attemptId: string, clientId = 'web-demo') =>
+    request<{ aborted: string; active: ClientState['regions'][number]['active'] }>(
+      `/api/client/attempts/${encodeURIComponent(attemptId)}/abort`,
+      { method: 'POST', body: JSON.stringify({ client_id: clientId }) },
+    ),
+  clientWithdraw: (region: string, clientId = 'web-demo') =>
+    request<WithdrawResult>('/api/client/withdraw', {
+      method: 'POST',
+      body: JSON.stringify({ region_code: region, client_id: clientId }),
+    }),
+  validateBundle: (manifests: Array<Record<string, unknown>>) =>
+    request<ValidationReport>('/api/client/validate-bundle', {
+      method: 'POST',
+      body: JSON.stringify({ manifests }),
+    }),
+  clientFixtures: () => request<FixtureScenario[]>('/api/client/fixtures'),
+  clientSamplePage: (region: string, pageCode: string, variables: Record<string, unknown>) =>
+    request<ClientSamplePage>(
+      `/api/client/sample/${pageCode}?region_code=${encodeURIComponent(region)}&variables=${encodeURIComponent(
+        JSON.stringify(variables),
+      )}`,
+    ),
 }

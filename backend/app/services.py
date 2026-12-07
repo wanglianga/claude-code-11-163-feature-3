@@ -206,6 +206,14 @@ def update_key(db: Session, actor: str, key_id: int, payload: dict[str, Any]) ->
             # 旧批准只对旧原文有效：重开审核，旧语言包快照不受影响。
             tr.status = ST_SUBMITTED
             reopened.append(f"{tr.language}:approved->submitted")
+
+    # 地区变体：该键的地区特译全部标记“待语义重核”，已批覆盖重开审核；
+    # 三态决策（明确回原文/未覆盖）本身不被改写，地区审核结论不因基础更新被覆盖。
+    from .region_services import on_key_source_revised
+
+    region_affected = on_key_source_revised(db, mk)
+    if region_affected:
+        reopened.extend(region_affected)
     log_event(
         db,
         actor,

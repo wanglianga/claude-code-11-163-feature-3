@@ -1,0 +1,20 @@
+{
+  "format": "overlay-v1",
+  "kind": "base",
+  "package_no": "FIX-CYC-A",
+  "combo_no": "FIX-COMBO-CYC",
+  "version": "1.0.0",
+  "language": "zh-CN",
+  "language_name": "环 A（伪装基础包）",
+  "requires": [
+    {
+      "package_no": "FIX-CYC-B",
+      "version": "1.0.0",
+      "format": "overlay-v1",
+      "kind": "base"
+    }
+  ],
+  "entry_count": 0,
+  "entries": [],
+  "checksum": "sha256:1bd2c4c2c3751bb1c0b5438ac3638b90fd464f0a71cbac36140b15ab94213df6"
+}

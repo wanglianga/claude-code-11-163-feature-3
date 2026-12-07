@@ -1,0 +1,21 @@
+{
+  "format": "overlay-v1",
+  "kind": "region-overlay",
+  "package_no": "FIX-CYC-B",
+  "combo_no": "FIX-COMBO-CYC",
+  "version": "1.0.0",
+  "language": "zh-TW",
+  "language_name": "环 B（地区覆盖包）",
+  "base_language": "zh-CN",
+  "requires": [
+    {
+      "package_no": "FIX-CYC-A",
+      "version": "1.0.0",
+      "format": "overlay-v1",
+      "kind": "base"
+    }
+  ],
+  "entry_count": 0,
+  "entries": [],
+  "checksum": "sha256:3468e2128250f36ef6d4341fd975143415fe61982ed8b97e425a424835f9a695"
+}

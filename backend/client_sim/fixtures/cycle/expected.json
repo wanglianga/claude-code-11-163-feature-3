@@ -1,0 +1,8 @@
+{
+  "name": "cycle",
+  "title": "依赖环（A 与 B 互相引用）",
+  "expected_codes": [
+    "DEPENDENCY_CYCLE"
+  ],
+  "report_ok": false
+}

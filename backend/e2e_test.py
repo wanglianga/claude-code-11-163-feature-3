@@ -209,7 +209,8 @@ def scenario_gov() -> dict:
     r = c.post("/api/releases", headers=h_pm, json={"language": "zh-CN"})
     check(r.status_code == 201, r.text)
     b1 = r.json()
-    check(b1["total_keys"] == 44, f"应对全部 44 个在用键打包，实际 {b1['total_keys']}")
+    check(b1["total_keys"] == 144,
+          f"应对全部 144 个在用键打包（原 44 核心/演示 + 地区页 100），实际 {b1['total_keys']}")
     b1_reset03 = next(i for i in b1["items"] if i["key"] == "file.reset.03")
     check(not b1_reset03["is_fallback"] and b1_reset03["reviewer"] == "rev",
           "已批译文进包且记录审核人")
@@ -354,10 +355,10 @@ def scenario_cross() -> dict:
         review_tr(c, h_rev, tm[k]["id"], True, "页面样例确认语境无误")
         counts["approved"] += 1
 
-    # 发布：40 个核心键全部已批，4 个演示键缺译回退
+    # 发布：40 个核心键全部已批，4 个演示键缺译回退；地区页 100 个基础译文种子已批
     batch = c.post("/api/releases", headers=h_pm, json={"language": "zh-CN"}).json()
-    check(batch["translated_count"] == 40 and batch["fallback_count"] == 4,
-          f"核心 40 键应全部进包，实际 {batch['translated_count']}")
+    check(batch["translated_count"] == 140 and batch["fallback_count"] == 4,
+          f"核心 40 + 地区 100 应全部进包（140），4 个演示键回退，实际 {batch['translated_count']}/{batch['fallback_count']}")
     promo = c.get("/api/sample-pages/promo", params={"batch_id": batch["id"],
                   "variables": json.dumps({"name": "Ada", "amount": "¥20", "count": 1})},
                   headers=h_pm).json()
@@ -429,8 +430,9 @@ def scenario_context() -> dict:
         counts["approved"] += 1
 
     batch = c.post("/api/releases", headers=h_pm, json={"language": "zh-CN"}).json()
-    check(batch["translated_count"] == 40 and batch["fallback_count"] == 4,
-          "语境限定流程完成后同样应交付 40 个核心译文")
+    check(batch["translated_count"] == 140 and batch["fallback_count"] == 4,
+          f"语境限定流程完成后核心 40 + 地区 100 应交付 140，实际 "
+          f"{batch['translated_count']}/{batch['fallback_count']}")
     promo = c.get("/api/sample-pages/promo",
                   params={"batch_id": batch["id"],
                           "variables": json.dumps({"name": "Ada", "amount": "¥20", "count": 1})},

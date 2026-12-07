@@ -1,0 +1,21 @@
+{
+  "format": "overlay-v1",
+  "kind": "base",
+  "package_no": "FIX-BASE-VER-V1",
+  "combo_no": "FIX-COMBO-VER",
+  "version": "2.0.0",
+  "language": "zh-CN",
+  "language_name": "简体中文（基础）",
+  "entry_count": 1,
+  "entries": [
+    {
+      "key": "rv.glossary.01",
+      "key_id": 3101,
+      "source_revision": 1,
+      "source_sha256": "c1db83d165ed908a486fa07847c000ee987bdb8bb7fc6b6fdbbb9a932eab1005",
+      "template": "保存",
+      "is_fallback": false
+    }
+  ],
+  "checksum": "sha256:55ddb5323d566fecffa01956224e05cc32dd8fc095da281f9351577a01cd4784"
+}

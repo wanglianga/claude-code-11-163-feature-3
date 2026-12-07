@@ -1,0 +1,142 @@
+{
+  "format": "overlay-v1",
+  "kind": "region-overlay",
+  "package_no": "FIX-OV-ZHSG-V1",
+  "combo_no": "FIX-COMBO-OVERLAY",
+  "version": "1.0.0",
+  "language": "zh-SG",
+  "language_name": "简体中文（新加坡）",
+  "base_language": "zh-CN",
+  "requires": [
+    {
+      "package_no": "FIX-BASE-ZHCN-V1",
+      "version": "1.0.0",
+      "format": "overlay-v1",
+      "kind": "base"
+    }
+  ],
+  "entry_count": 10,
+  "entries": [
+    {
+      "key": "rv.glossary.01",
+      "key_id": 2040,
+      "source_revision": 1,
+      "source_sha256": "c1db83d165ed908a486fa07847c000ee987bdb8bb7fc6b6fdbbb9a932eab1005",
+      "decision": "override",
+      "template": "储存",
+      "provenance": "region_override",
+      "review_status": "approved",
+      "needs_recheck": false,
+      "blank_approved": false
+    },
+    {
+      "key": "rv.glossary.02",
+      "key_id": 2041,
+      "source_revision": 1,
+      "source_sha256": "ec00af4c7c541603fffc484a39f51b0ecaa7fa50004e5725c4fd722e6cef2365",
+      "decision": "override",
+      "template": "软体",
+      "provenance": "region_override",
+      "review_status": "approved",
+      "needs_recheck": false,
+      "blank_approved": false
+    },
+    {
+      "key": "rv.glossary.03",
+      "key_id": 2042,
+      "source_revision": 1,
+      "source_sha256": "ab580e9372aabbe72eb5c87dcdf594fa5c6f3891114a3413214ab27ad528f62b",
+      "decision": "override",
+      "template": "滑鼠",
+      "provenance": "region_override",
+      "review_status": "approved",
+      "needs_recheck": false,
+      "blank_approved": false
+    },
+    {
+      "key": "rv.glossary.04",
+      "key_id": 2043,
+      "source_revision": 1,
+      "source_sha256": "025338cd66993b43f1d11dbfe946c6b7aebad3e9197adc1b970145c909a6a38c",
+      "decision": "override",
+      "template": "荧幕",
+      "provenance": "region_override",
+      "review_status": "approved",
+      "needs_recheck": false,
+      "blank_approved": false
+    },
+    {
+      "key": "rv.glossary.05",
+      "key_id": 2044,
+      "source_revision": 1,
+      "source_sha256": "6c3d4d8e36f71b44be716f9ab72f5e361b59adfcc0e85b08eeeac374b08b095b",
+      "decision": "override",
+      "template": "印表机",
+      "provenance": "region_override",
+      "review_status": "approved",
+      "needs_recheck": false,
+      "blank_approved": false
+    },
+    {
+      "key": "rv.glossary.06",
+      "key_id": 2045,
+      "source_revision": 1,
+      "source_sha256": "f57a547dfed3b5541b22772f826adfcd5076824061df9467335113fc716bde4d",
+      "decision": "override",
+      "template": "档案",
+      "provenance": "region_override",
+      "review_status": "approved",
+      "needs_recheck": false,
+      "blank_approved": false
+    },
+    {
+      "key": "rv.glossary.07",
+      "key_id": 2046,
+      "source_revision": 1,
+      "source_sha256": "83909f82446ee9c3e82a04ace7c904f1b6a4b230d1b970b55932d62959fbe73d",
+      "decision": "override",
+      "template": "设定",
+      "provenance": "region_override",
+      "review_status": "approved",
+      "needs_recheck": false,
+      "blank_approved": false
+    },
+    {
+      "key": "rv.glossary.08",
+      "key_id": 2047,
+      "source_revision": 1,
+      "source_sha256": "a016434a1bc6b805366fdb139806773b9d297f6523e3929030a1766346a7a299",
+      "decision": "override",
+      "template": "登出",
+      "provenance": "region_override",
+      "review_status": "approved",
+      "needs_recheck": false,
+      "blank_approved": false
+    },
+    {
+      "key": "rv.glossary.09",
+      "key_id": 2048,
+      "source_revision": 1,
+      "source_sha256": "0b57e967ff55ce5d934b1ac35a1e4a404e69444be35dba221b8a345b161d4ec6",
+      "decision": "override",
+      "template": "电邮",
+      "provenance": "region_override",
+      "review_status": "approved",
+      "needs_recheck": false,
+      "blank_approved": false
+    },
+    {
+      "key": "rv.glossary.10",
+      "key_id": 2049,
+      "source_revision": 1,
+      "source_sha256": "6f1c3d4ae9d309376f2f99eeded2d613fbcb18a50b9b35a18d6ce51b898201c4",
+      "decision": "override",
+      "template": "桌上型电脑",
+      "provenance": "region_override",
+      "review_status": "approved",
+      "needs_recheck": false,
+      "blank_approved": false
+    }
+  ],
+  "checksum": "sha256:f5035756c7c143ebd843ece8d59c278b04cb0500ae56c1b227e7b0038f21e161"
+}

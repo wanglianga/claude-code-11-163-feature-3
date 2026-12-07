@@ -127,3 +127,62 @@ class EventOut(BaseModel):
     target: str
     detail: str
     created_at: str
+
+
+# ---------- 地区语言变体 ----------
+
+class VariantIn(BaseModel):
+    code: str = Field(min_length=2, max_length=16)
+    name: str = Field(min_length=1, max_length=128)
+
+
+class BaseVariantIn(BaseModel):
+    code: str = Field(min_length=2, max_length=16)
+    name: str = Field(min_length=1, max_length=128)
+
+
+class ParentIn(BaseModel):
+    parent_code: str = Field(min_length=2, max_length=16)
+
+
+class RegionDecisionIn(BaseModel):
+    # uncovered=恢复未覆盖（继承基础）；force_source=明确回原文
+    mode: str
+
+
+class RegionOverrideIn(BaseModel):
+    target_template: Any
+
+
+class BlankApprovalIn(BaseModel):
+    approved: bool
+    comment: str = ""
+
+
+class RegionReviewIn(BaseModel):
+    comment: str = ""
+
+
+class ComboCreateIn(BaseModel):
+    page_code: str = "region"
+
+
+class ClientInstallIn(BaseModel):
+    region_code: str
+    combo_id: int | None = None
+    manifests: list[dict[str, Any]] | None = None
+    fault: str | None = None  # disconnect_after_stage
+    client_id: str = "web-demo"
+
+
+class ClientAttemptIn(BaseModel):
+    client_id: str = "web-demo"
+
+
+class ClientWithdrawIn(BaseModel):
+    region_code: str
+    client_id: str = "web-demo"
+
+
+class ValidateBundleIn(BaseModel):
+    manifests: list[dict[str, Any]]

@@ -1,0 +1,32 @@
+{
+  "format": "overlay-v1",
+  "kind": "region-overlay",
+  "package_no": "FIX-OV-VER-V1",
+  "combo_no": "FIX-COMBO-VER",
+  "version": "1.0.0",
+  "language": "zh-TW",
+  "language_name": "繁體中文（台灣）",
+  "base_language": "zh-CN",
+  "requires": [
+    {
+      "package_no": "FIX-BASE-VER-V1",
+      "version": "9.9.9",
+      "format": "overlay-v1",
+      "kind": "base"
+    }
+  ],
+  "entry_count": 1,
+  "entries": [
+    {
+      "key": "rv.glossary.01",
+      "key_id": 3101,
+      "source_revision": 1,
+      "source_sha256": "c1db83d165ed908a486fa07847c000ee987bdb8bb7fc6b6fdbbb9a932eab1005",
+      "decision": "override",
+      "template": "儲存",
+      "provenance": "region_override",
+      "review_status": "approved"
+    }
+  ],
+  "checksum": "sha256:040fe4f53b7a5c6933f1ca5ff7f799a6d8e177ee12e7331201901fc233a8e86f"
+}

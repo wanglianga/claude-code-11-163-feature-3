@@ -1,0 +1,6 @@
+{
+  "name": "flat_valid",
+  "title": "合法平包（zh-TW 全量 100 条，单包可装）",
+  "expected_codes": [],
+  "report_ok": true
+}
